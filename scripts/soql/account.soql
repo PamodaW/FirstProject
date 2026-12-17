@@ -2,5 +2,6 @@
 // You can execute queries in VS Code by selecting the
 //     query text and running the command:
 //     SFDX: Execute SOQL Query with Currently Selected Text
+// Only select queries we can use in SOQL
 
 SELECT Id, Name FROM Account
